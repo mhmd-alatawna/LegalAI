@@ -1,0 +1,6 @@
+.venv/
+COLIEE_2024_Task1/
+RawFiles/
+Databases/
+**/__pycache__/
+.idea/
